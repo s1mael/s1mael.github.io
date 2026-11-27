@@ -353,3 +353,64 @@ html[data-theme='dark'] #page .butterfly-flink-list .flink-list-item {
     padding: 13px 14px;
   }
 }
+
+/* 文章背景音乐：front-matter 写 bgm: 音频地址 即可，bgm_title 可选 */
+.post-bgm {
+  position: fixed;
+  left: 24px;
+  bottom: 88px;
+  z-index: 90;
+}
+.post-bgm .post-bgm-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--card-bg);
+  color: var(--accent);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.post-bgm .post-bgm-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(73, 48, 23, .18);
+}
+.post-bgm.playing .post-bgm-btn {
+  animation: postBgmPulse 2.4s ease-in-out infinite;
+}
+.post-bgm .post-bgm-tip {
+  position: absolute;
+  left: 54px;
+  bottom: 10px;
+  max-width: 240px;
+  padding: 5px 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card-bg);
+  color: var(--ink-soft);
+  font-size: 12px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity .25s ease, transform .25s ease;
+  pointer-events: none;
+}
+.post-bgm:hover .post-bgm-tip {
+  opacity: 1;
+  transform: translateX(0);
+}
+@keyframes postBgmPulse {
+  0%, 100% { box-shadow: var(--shadow); }
+  50% { box-shadow: 0 0 0 6px var(--accent-soft); }
+}
+@media screen and (max-width: 768px) {
+  .post-bgm { left: 16px; bottom: 76px; }
+}
