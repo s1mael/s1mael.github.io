@@ -7,14 +7,14 @@
   --tile-bg: rgba(255, 255, 255, 0.78);
   --tile-bg-hover: #ffffff;
   --panel-bg: rgba(255, 255, 255, 0.45);
-  --line: rgba(173, 126, 73, 0.18);
-  --shadow: 0 18px 44px rgba(73, 48, 23, 0.08);
-  --shadow-hover: 0 22px 48px rgba(73, 48, 23, 0.14);
+  --line: rgba(140, 152, 166, 0.26);
+  --shadow: 0 18px 44px rgba(32, 41, 54, 0.08);
+  --shadow-hover: 0 22px 48px rgba(32, 41, 54, 0.14);
   --ink: #24313b;
   --ink-soft: #6b7683;
   --ink-faint: #98a2ad;
-  --accent: #ad7e49;
-  --accent-soft: rgba(173, 126, 73, 0.12);
+  --accent: #6f7b88;
+  --accent-soft: rgba(140, 152, 166, 0.16);
   --nav-bg: rgba(238, 243, 247, 0.84);
   --footer-bg: rgba(226, 232, 238, 0.42);
   --bg-1: #f8fbff;
@@ -34,8 +34,8 @@ html[data-theme='dark'] {
   --ink: rgba(255, 255, 255, 0.9);
   --ink-soft: rgba(255, 255, 255, 0.62);
   --ink-faint: rgba(255, 255, 255, 0.38);
-  --accent: #d5ac73;
-  --accent-soft: rgba(213, 172, 115, 0.14);
+  --accent: #c3ccd6;
+  --accent-soft: rgba(195, 204, 214, 0.16);
   --nav-bg: rgba(16, 18, 21, 0.84);
   --footer-bg: rgba(16, 18, 21, 0.6);
   --bg-1: #0e1012;
@@ -110,10 +110,10 @@ body {
 
 /* 侧栏 Follow Me 按钮 */
 #card-info-btn {
-  background: linear-gradient(135deg, rgba(232, 205, 160, 0.9) 0%, rgba(214, 175, 114, 0.9) 100%) !important;
-  color: #5c3d20 !important;
-  border: 1px solid rgba(173, 126, 73, 0.22) !important;
-  box-shadow: 0 8px 18px rgba(92, 63, 32, 0.12);
+  background: linear-gradient(135deg, rgba(228, 233, 239, 0.95) 0%, rgba(176, 187, 199, 0.95) 100%) !important;
+  color: #3d4650 !important;
+  border: 1px solid rgba(140, 152, 166, 0.4) !important;
+  box-shadow: 0 8px 18px rgba(48, 58, 72, 0.14);
 }
 
 #card-info-btn i,
@@ -221,7 +221,7 @@ html[data-theme='dark'] #waline-wrap {
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--tile-bg);
-  box-shadow: 0 6px 18px rgba(73, 48, 23, 0.05);
+  box-shadow: 0 6px 18px rgba(32, 41, 54, 0.05);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease,
     background-color 0.25s ease;
 }
@@ -388,7 +388,7 @@ html[data-theme='dark'] #page .friend-tip i {
 }
 .post-bgm .post-bgm-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(73, 48, 23, .18);
+  box-shadow: 0 14px 30px rgba(32, 41, 54, .18);
 }
 .post-bgm.playing .post-bgm-btn {
   animation: postBgmPulse 2.4s ease-in-out infinite;
