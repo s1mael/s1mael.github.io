@@ -572,3 +572,13 @@ html[data-theme='dark'] #page .butterfly-flink-list .flink-list-item {
   color: var(--accent);
   font-size: 13px;
 }
+/* 关于页极简版：联系方式收进身份卡 */
+#article-container .about-hero {
+  flex-wrap: wrap;
+}
+#article-container .about-hero .about-contact {
+  flex: 1 0 100%;
+  margin: 8px 0 0;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
