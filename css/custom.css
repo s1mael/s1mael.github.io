@@ -325,9 +325,9 @@ html[data-theme='dark'] #page .butterfly-flink-list .flink-list-item {
   gap: 9px;
   margin-top: 18px;
   padding: 12px 14px;
-  border: 1px dashed var(--line);
+  border: 1px dashed rgba(148, 159, 172, .45);
   border-radius: 12px;
-  background: var(--accent-soft);
+  background: rgba(176, 187, 199, .16);
   color: var(--ink-soft);
   font-size: 12.5px;
   line-height: 1.65;
@@ -335,7 +335,16 @@ html[data-theme='dark'] #page .butterfly-flink-list .flink-list-item {
 
 #page .friend-tip i {
   margin-top: 3px;
-  color: var(--accent);
+  color: #8b96a3;
+}
+
+html[data-theme='dark'] #page .friend-tip {
+  border-color: rgba(200, 210, 222, .22);
+  background: rgba(200, 210, 222, .07);
+}
+
+html[data-theme='dark'] #page .friend-tip i {
+  color: #c3ccd6;
 }
 
 /* 友链与评论之间的剪刀分割线 */
