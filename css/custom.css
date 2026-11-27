@@ -3,45 +3,49 @@
    浅色 / 深色两套变量，深色用 html[data-theme='dark'] 覆盖
    ============================================================ */
 :root {
-  --card-bg: rgba(255, 255, 255, 0.72);
-  --tile-bg: rgba(255, 255, 255, 0.78);
+  --card-bg: rgba(255, 255, 255, 0.76);
+  --tile-bg: rgba(255, 255, 255, 0.82);
   --tile-bg-hover: #ffffff;
-  --panel-bg: rgba(255, 255, 255, 0.45);
-  --line: rgba(140, 152, 166, 0.26);
-  --shadow: 0 18px 44px rgba(32, 41, 54, 0.08);
-  --shadow-hover: 0 22px 48px rgba(32, 41, 54, 0.14);
-  --ink: #24313b;
-  --ink-soft: #6b7683;
-  --ink-faint: #98a2ad;
-  --accent: #6f7b88;
-  --accent-soft: rgba(140, 152, 166, 0.16);
-  --nav-bg: rgba(238, 243, 247, 0.84);
-  --footer-bg: rgba(226, 232, 238, 0.42);
-  --bg-1: #f8fbff;
-  --bg-2: #f1f5f9;
-  --glow-1: rgba(110, 168, 254, 0.14);
-  --glow-2: rgba(72, 190, 178, 0.12);
+  --panel-bg: rgba(255, 255, 255, 0.5);
+  --line: rgba(24, 71, 57, 0.16);
+  --shadow: 0 18px 44px rgba(14, 46, 37, 0.09);
+  --shadow-hover: 0 22px 48px rgba(14, 46, 37, 0.16);
+  --ink: #1d2b25;
+  --ink-soft: #5c6c64;
+  --ink-faint: #8b9a92;
+  --accent: #2f6b57;
+  --silver: #aeb9b3;
+  --green-deep: #1b4d3e;
+  --accent-soft: rgba(160, 177, 168, 0.22);
+  --nav-bg: rgba(234, 241, 237, 0.86);
+  --footer-bg: rgba(222, 231, 226, 0.5);
+  --bg-1: #f3f8f5;
+  --bg-2: #e8f0eb;
+  --glow-1: rgba(76, 140, 116, 0.14);
+  --glow-2: rgba(150, 176, 166, 0.14);
 }
 
 html[data-theme='dark'] {
-  --card-bg: rgba(24, 27, 31, 0.74);
-  --tile-bg: rgba(255, 255, 255, 0.04);
-  --tile-bg-hover: rgba(255, 255, 255, 0.07);
-  --panel-bg: rgba(0, 0, 0, 0.18);
-  --line: rgba(255, 255, 255, 0.08);
-  --shadow: 0 18px 44px rgba(0, 0, 0, 0.38);
-  --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.5);
-  --ink: rgba(255, 255, 255, 0.9);
-  --ink-soft: rgba(255, 255, 255, 0.62);
-  --ink-faint: rgba(255, 255, 255, 0.38);
-  --accent: #c3ccd6;
-  --accent-soft: rgba(195, 204, 214, 0.16);
-  --nav-bg: rgba(16, 18, 21, 0.84);
-  --footer-bg: rgba(16, 18, 21, 0.6);
-  --bg-1: #0e1012;
-  --bg-2: #14171a;
-  --glow-1: rgba(110, 168, 254, 0.08);
-  --glow-2: rgba(72, 190, 178, 0.07);
+  --card-bg: rgba(19, 27, 24, 0.78);
+  --tile-bg: rgba(255, 255, 255, 0.045);
+  --tile-bg-hover: rgba(255, 255, 255, 0.08);
+  --panel-bg: rgba(0, 0, 0, 0.22);
+  --line: rgba(178, 199, 189, 0.14);
+  --shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+  --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.55);
+  --ink: rgba(233, 241, 237, 0.92);
+  --ink-soft: rgba(214, 228, 221, 0.64);
+  --ink-faint: rgba(214, 228, 221, 0.4);
+  --accent: #9dc3b2;
+  --silver: #c3ccc7;
+  --green-deep: #2c6b57;
+  --accent-soft: rgba(157, 195, 178, 0.16);
+  --nav-bg: rgba(11, 18, 15, 0.86);
+  --footer-bg: rgba(11, 18, 15, 0.62);
+  --bg-1: #0b1210;
+  --bg-2: #101a16;
+  --glow-1: rgba(76, 140, 116, 0.1);
+  --glow-2: rgba(150, 176, 166, 0.08);
 }
 
 body {
@@ -57,7 +61,7 @@ body {
 #page-header.nav-fixed #nav {
   background: var(--nav-bg);
   backdrop-filter: blur(14px);
-  box-shadow: 0 10px 30px rgba(68, 78, 92, 0.12);
+  box-shadow: 0 10px 30px rgba(14, 46, 37, 0.1);
 }
 
 #nav #site-name,
@@ -68,12 +72,12 @@ body {
 /* ---------------- 顶部大图 ---------------- */
 #page-header.not-home-page {
   background-image:
-    linear-gradient(160deg, rgba(10, 28, 24, 0.82) 0%, rgba(16, 42, 35, 0.6) 55%, rgba(18, 46, 39, 0.5) 100%),
+    linear-gradient(160deg, rgba(6, 26, 21, 0.86) 0%, rgba(12, 40, 32, 0.66) 55%, rgba(14, 46, 36, 0.55) 100%),
     url('/img/c.jpg') !important;
   background-size: cover !important;
   background-position: center 32% !important;
   background-repeat: no-repeat !important;
-  background-color: #16302a !important;
+  background-color: #0f2b23 !important;
 }
 
 #page-header.not-home-page #page-site-info #site-title {
@@ -110,10 +114,10 @@ body {
 
 /* 侧栏 Follow Me 按钮 */
 #card-info-btn {
-  background: linear-gradient(135deg, rgba(228, 233, 239, 0.95) 0%, rgba(176, 187, 199, 0.95) 100%) !important;
-  color: #3d4650 !important;
-  border: 1px solid rgba(140, 152, 166, 0.4) !important;
-  box-shadow: 0 8px 18px rgba(48, 58, 72, 0.14);
+  background: linear-gradient(135deg, rgba(47, 107, 87, 0.96) 0%, rgba(24, 71, 57, 0.98) 100%) !important;
+  color: #eaf2ee !important;
+  border: 1px solid rgba(174, 185, 179, 0.5) !important;
+  box-shadow: 0 8px 18px rgba(14, 46, 37, 0.24);
 }
 
 #card-info-btn i,
@@ -221,7 +225,7 @@ html[data-theme='dark'] #waline-wrap {
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--tile-bg);
-  box-shadow: 0 6px 18px rgba(32, 41, 54, 0.05);
+  box-shadow: 0 6px 18px rgba(14, 46, 37, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease,
     background-color 0.25s ease;
 }
@@ -325,9 +329,9 @@ html[data-theme='dark'] #page .butterfly-flink-list .flink-list-item {
   gap: 9px;
   margin-top: 18px;
   padding: 12px 14px;
-  border: 1px dashed rgba(148, 159, 172, .45);
+  border: 1px dashed rgba(174, 185, 179, .5);
   border-radius: 12px;
-  background: rgba(176, 187, 199, .16);
+  background: rgba(174, 185, 179, .18);
   color: var(--ink-soft);
   font-size: 12.5px;
   line-height: 1.65;
@@ -335,16 +339,16 @@ html[data-theme='dark'] #page .butterfly-flink-list .flink-list-item {
 
 #page .friend-tip i {
   margin-top: 3px;
-  color: #8b96a3;
+  color: #7f8f87;
 }
 
 html[data-theme='dark'] #page .friend-tip {
-  border-color: rgba(200, 210, 222, .22);
-  background: rgba(200, 210, 222, .07);
+  border-color: rgba(195, 204, 199, .24);
+  background: rgba(195, 204, 199, .08);
 }
 
 html[data-theme='dark'] #page .friend-tip i {
-  color: #c3ccd6;
+  color: #c3ccc7;
 }
 
 /* 友链与评论之间的剪刀分割线 */
