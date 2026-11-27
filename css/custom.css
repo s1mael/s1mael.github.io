@@ -542,3 +542,33 @@ html[data-theme='dark'] #page .butterfly-flink-list .flink-list-item {
   color: var(--accent);
   font-size: 12px;
 }
+/* 关于页：联系方式胶囊 */
+#article-container .about-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 4px 0;
+}
+#article-container .about-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--tile-bg);
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1;
+  text-decoration: none;
+  transition: border-color .25s ease, color .25s ease, transform .25s ease;
+}
+#article-container .about-contact a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+#article-container .about-contact a i {
+  color: var(--accent);
+  font-size: 13px;
+}
