@@ -114,10 +114,14 @@ body {
 
 /* 侧栏 Follow Me 按钮 */
 #card-info-btn {
-  background: linear-gradient(135deg, rgba(47, 107, 87, 0.96) 0%, rgba(24, 71, 57, 0.98) 100%) !important;
-  color: #eaf2ee !important;
-  border: 1px solid rgba(174, 185, 179, 0.5) !important;
-  box-shadow: 0 8px 18px rgba(14, 46, 37, 0.24);
+  background: linear-gradient(135deg, rgba(228, 233, 239, 0.96) 0%, rgba(176, 187, 199, 0.96) 100%) !important;
+  color: #3d4650 !important;
+  border: 1px solid rgba(174, 185, 179, 0.6) !important;
+  box-shadow: 0 8px 18px rgba(60, 75, 88, 0.18);
+}
+
+#card-info-btn:hover {
+  background: linear-gradient(135deg, rgba(214, 220, 228, 0.98) 0%, rgba(160, 172, 184, 0.98) 100%) !important;
 }
 
 #card-info-btn i,
