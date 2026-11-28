@@ -38,32 +38,32 @@
 }
 
 html[data-theme='dark'] {
-  --card-bg: rgba(17, 25, 21, 0.5);
+  --card-bg: rgba(14, 16, 15, 0.55);
   --tile-bg: rgba(255, 255, 255, 0.05);
   --tile-bg-hover: rgba(255, 255, 255, 0.09);
-  --panel-bg: rgba(0, 0, 0, 0.18);
-  --line: rgba(178, 199, 189, 0.14);
-  --shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
-  --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.55);
-  --ink: rgba(233, 241, 237, 0.92);
-  --ink-soft: rgba(214, 228, 221, 0.64);
-  --ink-faint: rgba(214, 228, 221, 0.4);
+  --panel-bg: rgba(0, 0, 0, 0.28);
+  --line: rgba(178, 199, 189, 0.12);
+  --shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
+  --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.68);
+  --ink: rgba(236, 242, 239, 0.92);
+  --ink-soft: rgba(214, 228, 221, 0.62);
+  --ink-faint: rgba(214, 228, 221, 0.36);
   --accent: #9dc3b2;
   --silver: #c3ccc7;
-  --green-deep: #2c6b57;
-  --accent-soft: rgba(157, 195, 178, 0.16);
-  --nav-bg: rgba(11, 18, 15, 0.86);
-  --footer-bg: rgba(11, 18, 15, 0.62);
-  --bg-1: #0b1210;
-  --bg-2: #101a16;
-  --glow-1: rgba(76, 140, 116, 0.1);
-  --glow-2: rgba(150, 176, 166, 0.08);
+  --green-deep: #1f4d3f;
+  --accent-soft: rgba(157, 195, 178, 0.14);
+  --nav-bg: rgba(4, 6, 5, 0.9);
+  --footer-bg: rgba(4, 6, 5, 0.72);
+  --bg-1: #040505;
+  --bg-2: #0a0d0c;
+  --glow-1: rgba(47, 107, 87, 0.2);
+  --glow-2: rgba(120, 160, 145, 0.08);
   --wave-mid-1: rgba(157, 195, 178, 0.3);
-  --wave-mid-2: rgba(157, 195, 178, 0.08);
+  --wave-mid-2: rgba(157, 195, 178, 0.07);
   --wave-back-1: rgba(157, 195, 178, 0.2);
-  
-  --wave-front-1: rgba(11, 18, 16, 0.6);
-  --wave-front-2: rgba(16, 26, 22, 0.95);
+  --wave-back-2: rgba(157, 195, 178, 0.03);
+  --wave-front-1: rgba(4, 6, 5, 0.6);
+  --wave-front-2: rgba(10, 13, 12, 0.96);
 }
 
 body {
@@ -95,6 +95,11 @@ body {
   background-color: #0f2b23 !important;
 }
 
+html[data-theme='dark'] #page-header.not-home-page {
+  background-image:
+    linear-gradient(160deg, rgba(2, 6, 4, 0.92) 0%, rgba(4, 12, 9, 0.74) 55%, rgba(6, 16, 12, 0.62) 100%),
+    url('/img/c.jpg') !important;
+}
 #page-header.not-home-page #page-site-info #site-title {
   text-shadow: 0 4px 22px rgba(0, 0, 0, 0.45);
   letter-spacing: 0.06em;
@@ -177,13 +182,13 @@ body {
 /* Waline 深色适配 */
 html[data-theme='dark'] #waline-wrap {
   --waline-theme-color: var(--accent);
-  --waline-bgcolor: #17191c;
-  --waline-bgcolor-light: #1d2024;
+  --waline-bgcolor: #0b0e0d;
+  --waline-bgcolor-light: #131715;
   --waline-border-color: rgba(255, 255, 255, 0.08);
   --waline-color: rgba(255, 255, 255, 0.75);
-  --waline-disable-bgcolor: #22262a;
+  --waline-disable-bgcolor: #1a1e1c;
   --waline-disable-color: rgba(255, 255, 255, 0.35);
-  --waline-info-bgcolor: #1d2024;
+  --waline-info-bgcolor: #131715;
   --waline-info-color: rgba(255, 255, 255, 0.5);
   --waline-light-grey: rgba(255, 255, 255, 0.5);
   --waline-dark-grey: rgba(255, 255, 255, 0.72);
