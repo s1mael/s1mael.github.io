@@ -633,3 +633,75 @@ html[data-theme='dark'] #page .friend-tip i {
 #article-container .category-list-count {
   color: var(--ink-faint) !important;
 }
+
+/* ---------------- Banner 底部动态波浪 ---------------- */
+:root {
+  --wave-mask: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%20100'%20preserveAspectRatio='none'%3E%3Cpath%20d='M0,58%20C100,98%20200,18%20300,58%20C400,98%20500,18%20600,58%20C700,98%20800,18%20900,58%20C1000,98%201100,18%201200,58%20L1200,100%20L0,100%20Z'%20fill='%23000'/%3E%3C/svg%3E");
+}
+
+#page-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 84px;
+  background: var(--bg-1);
+  pointer-events: none;
+  -webkit-mask-image: var(--wave-mask);
+  mask-image: var(--wave-mask);
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+  -webkit-mask-size: 1200px 84px;
+  mask-size: 1200px 84px;
+  -webkit-mask-position: 0 0;
+  mask-position: 0 0;
+  animation: waveSlide 10s linear infinite;
+  z-index: 2;
+}
+
+#page-header.post-bg::after {
+  display: none;
+}
+
+#page-header #site-info,
+#page-header #page-site-info,
+#page-header #post-info,
+#page-header #scroll-down {
+  z-index: 3;
+}
+
+#page-header.full_page #scroll-down {
+  bottom: 96px;
+}
+
+@keyframes waveSlide {
+  from {
+    -webkit-mask-position: 0 0;
+    mask-position: 0 0;
+  }
+  to {
+    -webkit-mask-position: -1200px 0;
+    mask-position: -1200px 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #page-header::after {
+    height: 56px;
+    -webkit-mask-size: 800px 56px;
+    mask-size: 800px 56px;
+    animation: waveSlideSm 7s linear infinite;
+  }
+
+  @keyframes waveSlideSm {
+    from {
+      -webkit-mask-position: 0 0;
+      mask-position: 0 0;
+    }
+    to {
+      -webkit-mask-position: -800px 0;
+      mask-position: -800px 0;
+    }
+  }
+}
