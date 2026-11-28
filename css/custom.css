@@ -598,3 +598,38 @@ html[data-theme='dark'] #page .friend-tip i {
   padding-top: 14px;
   border-top: 1px dashed var(--line);
 }
+
+/* 标签云：统一成墨绿银色系 */
+#page .tag-cloud-list a,
+#article-container .tag-cloud-list a,
+.card-tag-cloud a,
+#aside-content .card-tag-cloud a {
+  margin: 6px 8px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background-color: var(--tile-bg) !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+#page .tag-cloud-list a:hover,
+#article-container .tag-cloud-list a:hover,
+.card-tag-cloud a:hover,
+#aside-content .card-tag-cloud a:hover {
+  background-color: var(--accent) !important;
+  color: #f3f8f5 !important;
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* 分类页 / 文章分类链接配色 */
+#article-container .category-list a,
+#article-container .category-list-link {
+  color: var(--ink) !important;
+}
+
+#article-container .category-list-count {
+  color: var(--ink-faint) !important;
+}
