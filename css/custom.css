@@ -38,32 +38,32 @@
 }
 
 html[data-theme='dark'] {
-  --card-bg: rgba(46, 52, 57, 0.5);
-  --tile-bg: rgba(255, 255, 255, 0.05);
-  --tile-bg-hover: rgba(255, 255, 255, 0.09);
-  --panel-bg: rgba(0, 0, 0, 0.22);
-  --line: rgba(200, 214, 222, 0.14);
-  --shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
-  --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.68);
-  --ink: rgba(236, 242, 239, 0.92);
-  --ink-soft: rgba(214, 228, 221, 0.62);
-  --ink-faint: rgba(214, 228, 221, 0.36);
-  --accent: #8fb3a6;
+  --card-bg: rgba(26, 61, 48, 0.42);
+  --tile-bg: rgba(32, 72, 57, 0.46);
+  --tile-bg-hover: rgba(40, 86, 68, 0.6);
+  --panel-bg: rgba(13, 36, 28, 0.5);
+  --line: rgba(126, 178, 154, 0.2);
+  --shadow: 0 18px 44px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.62);
+  --ink: rgba(236, 244, 239, 0.92);
+  --ink-soft: rgba(206, 226, 215, 0.64);
+  --ink-faint: rgba(206, 226, 215, 0.38);
+  --accent: #86b8a2;
   --silver: #c3ccc7;
   --green-deep: #1f4d3f;
-  --accent-soft: rgba(200, 214, 222, 0.12);
-  --nav-bg: rgba(18, 20, 23, 0.9);
-  --footer-bg: rgba(18, 20, 23, 0.72);
-  --bg-1: #141618;
-  --bg-2: #1c1f21;
-  --glow-1: rgba(110, 135, 150, 0.2);
-  --glow-2: rgba(150, 165, 175, 0.1);
-  --wave-mid-1: rgba(200, 214, 222, 0.18);
-  --wave-mid-2: rgba(200, 214, 222, 0.04);
-  --wave-back-1: rgba(200, 214, 222, 0.12);
-  --wave-back-2: rgba(200, 214, 222, 0.02);
-  --wave-front-1: rgba(20, 22, 24, 0.62);
-  --wave-front-2: rgba(28, 31, 33, 0.96);
+  --accent-soft: rgba(126, 178, 154, 0.16);
+  --nav-bg: rgba(6, 9, 8, 0.9);
+  --footer-bg: rgba(6, 9, 8, 0.72);
+  --bg-1: #050807;
+  --bg-2: #0b100d;
+  --glow-1: rgba(47, 107, 87, 0.26);
+  --glow-2: rgba(126, 178, 154, 0.12);
+  --wave-mid-1: rgba(47, 107, 87, 0.28);
+  --wave-mid-2: rgba(47, 107, 87, 0.07);
+  --wave-back-1: rgba(47, 107, 87, 0.16);
+  --wave-back-2: rgba(47, 107, 87, 0.03);
+  --wave-front-1: rgba(6, 9, 8, 0.7);
+  --wave-front-2: rgba(11, 16, 13, 0.96);
 }
 
 body {
@@ -191,13 +191,13 @@ html[data-theme='dark'] #page-header:not(.not-top-img)::before {
 /* Waline 深色适配 */
 html[data-theme='dark'] #waline-wrap {
   --waline-theme-color: var(--accent);
-  --waline-bgcolor: #1a1d1f;
-  --waline-bgcolor-light: #232729;
-  --waline-border-color: rgba(255, 255, 255, 0.08);
+  --waline-bgcolor: #0f1a15;
+  --waline-bgcolor-light: #16241d;
+  --waline-border-color: rgba(126, 178, 154, 0.14);
   --waline-color: rgba(255, 255, 255, 0.75);
-  --waline-disable-bgcolor: #2b3033;
+  --waline-disable-bgcolor: #1b2a23;
   --waline-disable-color: rgba(255, 255, 255, 0.35);
-  --waline-info-bgcolor: #232729;
+  --waline-info-bgcolor: #16241d;
   --waline-info-color: rgba(255, 255, 255, 0.5);
   --waline-light-grey: rgba(255, 255, 255, 0.5);
   --waline-dark-grey: rgba(255, 255, 255, 0.72);
