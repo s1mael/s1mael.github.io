@@ -24,6 +24,12 @@
   --bg-2: #e8f0eb;
   --glow-1: rgba(76, 140, 116, 0.14);
   --glow-2: rgba(150, 176, 166, 0.14);
+  --wave-mid-1: rgba(47, 107, 87, 0.5);
+  --wave-mid-2: rgba(47, 107, 87, 0.12);
+  --wave-back-1: rgba(47, 107, 87, 0.34);
+  
+  --wave-front-1: rgba(243, 248, 245, 0.62);
+  --wave-front-2: rgba(232, 240, 235, 0.95);
   --page-bg:
     radial-gradient(circle at top left, var(--glow-1), transparent 32%),
     radial-gradient(circle at top right, var(--glow-2), transparent 28%),
@@ -52,6 +58,12 @@ html[data-theme='dark'] {
   --bg-2: #101a16;
   --glow-1: rgba(76, 140, 116, 0.1);
   --glow-2: rgba(150, 176, 166, 0.08);
+  --wave-mid-1: rgba(157, 195, 178, 0.3);
+  --wave-mid-2: rgba(157, 195, 178, 0.08);
+  --wave-back-1: rgba(157, 195, 178, 0.2);
+  
+  --wave-front-1: rgba(11, 18, 16, 0.6);
+  --wave-front-2: rgba(16, 26, 22, 0.95);
 }
 
 body {
@@ -445,7 +457,7 @@ html[data-theme='dark'] #page .friend-tip i {
 .about-hero .about-avatar {
   flex: 0 0 76px;
   width: 76px;
-  height: 76px;
+  height: 92px;
   border-radius: 50%;
   object-fit: cover;
   box-shadow: 0 0 0 3px var(--accent-soft);
@@ -519,7 +531,7 @@ html[data-theme='dark'] #page .friend-tip i {
 #article-container .about-hero .about-avatar {
   flex: 0 0 76px;
   width: 76px;
-  height: 76px;
+  height: 92px;
   margin: 0;
   border-radius: 50%;
   object-fit: cover;
@@ -637,6 +649,7 @@ html[data-theme='dark'] #page .friend-tip i {
 /* ---------------- Banner 底部动态波浪 ---------------- */
 :root {
   --wave-mask: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%20100'%20preserveAspectRatio='none'%3E%3Cpath%20d='M0,70%20C200,110%20400,30%20600,70%20C800,110%201000,30%201200,70%20L1200,100%20L0,100%20Z'%20fill='%23000'/%3E%3C/svg%3E");
+  --wave-mask-b: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%20100'%20preserveAspectRatio='none'%3E%3Cpath%20d='M0,55%20C200,95%20400,20%20600,60%20C800,100%201000,15%201200,55%20L1200,100%20L0,100%20Z'%20fill='%23000'/%3E%3C/svg%3E");
 }
 
 #page-header::after {
@@ -646,8 +659,7 @@ html[data-theme='dark'] #page .friend-tip i {
   right: 0;
   bottom: -1px;
   height: 56px;
-  background: var(--page-bg);
-  background-attachment: fixed;
+  background: linear-gradient(180deg, var(--wave-front-1), var(--wave-front-2));
   pointer-events: none;
   -webkit-mask-image: var(--wave-mask);
   mask-image: var(--wave-mask);
@@ -705,5 +717,57 @@ html[data-theme='dark'] #page .friend-tip i {
       -webkit-mask-position: -900px 0;
       mask-position: -900px 0;
     }
+  }
+}
+/* ---------------- 波浪叠层（半透明，制造层次） ---------------- */
+#page-header .wave-layer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  pointer-events: none;
+  z-index: 1;
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+  will-change: mask-position;
+}
+
+#page-header .wave-layer.wave-mid {
+  height: 92px;
+  background: linear-gradient(180deg, var(--wave-mid-1), var(--wave-mid-2));
+  -webkit-mask-image: var(--wave-mask);
+  mask-image: var(--wave-mask);
+  -webkit-mask-size: 1200px 92px;
+  mask-size: 1200px 92px;
+  animation: waveSlide 22s linear infinite reverse;
+  filter: blur(1.2px);
+}
+
+#page-header .wave-layer.wave-back {
+  height: 124px;
+  background: linear-gradient(180deg, var(--wave-back-1), var(--wave-back-2));
+  -webkit-mask-image: var(--wave-mask-b);
+  mask-image: var(--wave-mask-b);
+  -webkit-mask-size: 1200px 124px;
+  mask-size: 1200px 124px;
+  animation: waveSlide 30s linear infinite;
+  filter: blur(1.8px);
+}
+
+#page-header.post-bg .wave-layer {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  #page-header .wave-layer.wave-mid {
+    height: 70px;
+    -webkit-mask-size: 900px 70px;
+    mask-size: 900px 70px;
+  }
+
+  #page-header .wave-layer.wave-back {
+    height: 94px;
+    -webkit-mask-size: 900px 94px;
+    mask-size: 900px 94px;
   }
 }
