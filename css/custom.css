@@ -24,6 +24,11 @@
   --bg-2: #e8f0eb;
   --glow-1: rgba(76, 140, 116, 0.14);
   --glow-2: rgba(150, 176, 166, 0.14);
+  --page-bg:
+    radial-gradient(circle at top left, var(--glow-1), transparent 32%),
+    radial-gradient(circle at top right, var(--glow-2), transparent 28%),
+    radial-gradient(circle at 82% 74%, var(--glow-1), transparent 30%),
+    linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
 }
 
 html[data-theme='dark'] {
@@ -50,11 +55,7 @@ html[data-theme='dark'] {
 }
 
 body {
-  background:
-    radial-gradient(circle at top left, var(--glow-1), transparent 32%),
-    radial-gradient(circle at top right, var(--glow-2), transparent 28%),
-    radial-gradient(circle at 82% 74%, var(--glow-1), transparent 30%),
-    linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  background: var(--page-bg);
   background-attachment: fixed;
 }
 
@@ -633,10 +634,9 @@ html[data-theme='dark'] #page .friend-tip i {
 #article-container .category-list-count {
   color: var(--ink-faint) !important;
 }
-
 /* ---------------- Banner 底部动态波浪 ---------------- */
 :root {
-  --wave-mask: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%20100'%20preserveAspectRatio='none'%3E%3Cpath%20d='M0,58%20C100,98%20200,18%20300,58%20C400,98%20500,18%20600,58%20C700,98%20800,18%20900,58%20C1000,98%201100,18%201200,58%20L1200,100%20L0,100%20Z'%20fill='%23000'/%3E%3C/svg%3E");
+  --wave-mask: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%20100'%20preserveAspectRatio='none'%3E%3Cpath%20d='M0,70%20C200,110%20400,30%20600,70%20C800,110%201000,30%201200,70%20L1200,100%20L0,100%20Z'%20fill='%23000'/%3E%3C/svg%3E");
 }
 
 #page-header::after {
@@ -644,19 +644,21 @@ html[data-theme='dark'] #page .friend-tip i {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 0;
-  height: 84px;
-  background: var(--bg-1);
+  bottom: -1px;
+  height: 56px;
+  background: var(--page-bg);
+  background-attachment: fixed;
   pointer-events: none;
   -webkit-mask-image: var(--wave-mask);
   mask-image: var(--wave-mask);
   -webkit-mask-repeat: repeat-x;
   mask-repeat: repeat-x;
-  -webkit-mask-size: 1200px 84px;
-  mask-size: 1200px 84px;
+  -webkit-mask-size: 1200px 56px;
+  mask-size: 1200px 56px;
   -webkit-mask-position: 0 0;
   mask-position: 0 0;
-  animation: waveSlide 10s linear infinite;
+  animation: waveSlide 16s linear infinite;
+  filter: drop-shadow(0 -5px 14px rgba(9, 30, 24, 0.14));
   z-index: 2;
 }
 
@@ -672,7 +674,7 @@ html[data-theme='dark'] #page .friend-tip i {
 }
 
 #page-header.full_page #scroll-down {
-  bottom: 96px;
+  bottom: 68px;
 }
 
 @keyframes waveSlide {
@@ -688,10 +690,10 @@ html[data-theme='dark'] #page .friend-tip i {
 
 @media screen and (max-width: 768px) {
   #page-header::after {
-    height: 56px;
-    -webkit-mask-size: 800px 56px;
-    mask-size: 800px 56px;
-    animation: waveSlideSm 7s linear infinite;
+    height: 44px;
+    -webkit-mask-size: 900px 44px;
+    mask-size: 900px 44px;
+    animation: waveSlideSm 11s linear infinite;
   }
 
   @keyframes waveSlideSm {
@@ -700,8 +702,8 @@ html[data-theme='dark'] #page .friend-tip i {
       mask-position: 0 0;
     }
     to {
-      -webkit-mask-position: -800px 0;
-      mask-position: -800px 0;
+      -webkit-mask-position: -900px 0;
+      mask-position: -900px 0;
     }
   }
 }
