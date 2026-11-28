@@ -103,6 +103,21 @@ html[data-theme='dark'] #page-header.not-home-page {
       linear-gradient(180deg, rgba(24, 70, 54, 0.2), rgba(14, 40, 30, 0.08)),
     url('/img/c.jpg') !important;
 }
+#page-header.full_page {
+  background-image:
+    linear-gradient(160deg, rgba(12, 22, 18, 0.18) 0%, rgba(16, 28, 22, 0.1) 55%, rgba(20, 32, 26, 0.06) 100%),
+      linear-gradient(180deg, rgba(214, 232, 222, 0.12), rgba(190, 214, 201, 0.05)),
+    url('/img/c.jpg') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+}
+
+html[data-theme='dark'] #page-header.full_page {
+  background-image:
+    linear-gradient(160deg, rgba(6, 14, 10, 0.22) 0%, rgba(10, 20, 15, 0.12) 55%, rgba(12, 24, 18, 0.06) 100%),
+      linear-gradient(180deg, rgba(24, 70, 54, 0.2), rgba(14, 40, 30, 0.08)),
+    url('/img/c.jpg') !important;
+}
 #page-header.not-home-page #page-site-info #site-title {
   text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6), 0 1px 3px rgba(0, 0, 0, 0.4);
   letter-spacing: 0.06em;
