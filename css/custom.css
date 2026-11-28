@@ -38,11 +38,11 @@
 }
 
 html[data-theme='dark'] {
-  --card-bg: rgba(14, 16, 15, 0.55);
+  --card-bg: rgba(38, 46, 42, 0.48);
   --tile-bg: rgba(255, 255, 255, 0.05);
   --tile-bg-hover: rgba(255, 255, 255, 0.09);
-  --panel-bg: rgba(0, 0, 0, 0.28);
-  --line: rgba(178, 199, 189, 0.12);
+  --panel-bg: rgba(0, 0, 0, 0.22);
+  --line: rgba(178, 199, 189, 0.2);
   --shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
   --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.68);
   --ink: rgba(236, 242, 239, 0.92);
@@ -52,18 +52,18 @@ html[data-theme='dark'] {
   --silver: #c3ccc7;
   --green-deep: #1f4d3f;
   --accent-soft: rgba(157, 195, 178, 0.14);
-  --nav-bg: rgba(4, 6, 5, 0.9);
-  --footer-bg: rgba(4, 6, 5, 0.72);
-  --bg-1: #040505;
-  --bg-2: #0a0d0c;
-  --glow-1: rgba(47, 107, 87, 0.2);
-  --glow-2: rgba(120, 160, 145, 0.08);
+  --nav-bg: rgba(16, 21, 19, 0.88);
+  --footer-bg: rgba(16, 21, 19, 0.72);
+  --bg-1: #141a17;
+  --bg-2: #1d2420;
+  --glow-1: rgba(47, 107, 87, 0.34);
+  --glow-2: rgba(120, 160, 145, 0.16);
   --wave-mid-1: rgba(157, 195, 178, 0.3);
   --wave-mid-2: rgba(157, 195, 178, 0.07);
   --wave-back-1: rgba(157, 195, 178, 0.2);
   --wave-back-2: rgba(157, 195, 178, 0.03);
-  --wave-front-1: rgba(4, 6, 5, 0.6);
-  --wave-front-2: rgba(10, 13, 12, 0.96);
+  --wave-front-1: rgba(20, 26, 23, 0.62);
+  --wave-front-2: rgba(30, 38, 34, 0.96);
 }
 
 body {
@@ -97,7 +97,7 @@ body {
 
 html[data-theme='dark'] #page-header.not-home-page {
   background-image:
-    linear-gradient(160deg, rgba(2, 6, 4, 0.92) 0%, rgba(4, 12, 9, 0.74) 55%, rgba(6, 16, 12, 0.62) 100%),
+    linear-gradient(160deg, rgba(7, 18, 14, 0.82) 0%, rgba(12, 30, 23, 0.6) 55%, rgba(16, 38, 30, 0.5) 100%),
     url('/img/c.jpg') !important;
 }
 #page-header.not-home-page #page-site-info #site-title {
@@ -182,13 +182,13 @@ html[data-theme='dark'] #page-header.not-home-page {
 /* Waline 深色适配 */
 html[data-theme='dark'] #waline-wrap {
   --waline-theme-color: var(--accent);
-  --waline-bgcolor: #0b0e0d;
-  --waline-bgcolor-light: #131715;
+  --waline-bgcolor: #1b211d;
+  --waline-bgcolor-light: #242b26;
   --waline-border-color: rgba(255, 255, 255, 0.08);
   --waline-color: rgba(255, 255, 255, 0.75);
-  --waline-disable-bgcolor: #1a1e1c;
+  --waline-disable-bgcolor: #2c332e;
   --waline-disable-color: rgba(255, 255, 255, 0.35);
-  --waline-info-bgcolor: #131715;
+  --waline-info-bgcolor: #242b26;
   --waline-info-color: rgba(255, 255, 255, 0.5);
   --waline-light-grey: rgba(255, 255, 255, 0.5);
   --waline-dark-grey: rgba(255, 255, 255, 0.72);
