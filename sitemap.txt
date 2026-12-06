@@ -1,0 +1,12 @@
+https://s1mael.github.io/posts/safe-linking/
+https://s1mael.github.io/posts/hello-world/
+https://s1mael.github.io/categories/index.html
+https://s1mael.github.io/tags/index.html
+https://s1mael.github.io/link/index.html
+https://s1mael.github.io/about/index.html
+https://s1mael.github.io/music/index.html
+https://s1mael.github.io/
+https://s1mael.github.io/tags/pwn/
+https://s1mael.github.io/tags/heap/
+https://s1mael.github.io/tags/glibc/
+https://s1mael.github.io/categories/%E5%A0%86/
